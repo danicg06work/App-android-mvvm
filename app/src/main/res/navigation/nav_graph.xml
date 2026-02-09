@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- Fragmento de Login -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.apptema3danielcazalilla.presentation.login.LoginFragment"
+        android:label="Login" >
+        <action
+            android:id="@+id/action_loginFragment_to_cochesFragment"
+            app:destination="@id/cochesFragment" />
+    </fragment>
+
+    <!-- Fragmento principal de la tienda -->
+    <fragment
+        android:id="@+id/cochesFragment"
+        android:name="com.example.apptema3danielcazalilla.presentation.coches.CochesFragment"
+        android:label="Tienda">
+
+        <action
+            android:id="@+id/action_cochesFragment_to_addCocheFragment"
+            app:destination="@id/addCocheFragment"/>
+
+        <action
+            android:id="@+id/action_cochesFragment_to_editCocheFragment"
+            app:destination="@id/editCocheFragment"/>
+
+        <action
+            android:id="@+id/action_cochesFragment_to_detalleCocheFragment"
+            app:destination="@id/detalleCocheFragment"/>
+    </fragment>
+
+    <!-- Fragmentos de añadir y editar coche -->
+    <fragment
+        android:id="@+id/addCocheFragment"
+        android:name="com.example.apptema3danielcazalilla.presentation.add.AddCocheFragment"
+        android:label="Añadir coche" />
+
+    <fragment
+        android:id="@+id/editCocheFragment"
+        android:name="com.example.apptema3danielcazalilla.presentation.edit.EditCocheFragment"
+        android:label="Editar coche" />
+
+    <fragment
+        android:id="@+id/detalleCocheFragment"
+        android:name="com.example.apptema3danielcazalilla.presentation.details.DetalleCocheFragment"
+        android:label="Detalle coche" />
+
+</navigation>
+

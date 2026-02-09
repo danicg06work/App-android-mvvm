@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Buscador -->
+    <item
+        android:id="@+id/menu_buscar"
+        android:title="Buscar"
+        android:icon="@drawable/ic_search" />
+
+    <!-- Filtro -->
+    <item
+        android:id="@+id/menu_filtro"
+        android:title="Filtro"
+        android:icon="@drawable/ic_filter" />
+
+    <!-- Logout -->
+    <item
+        android:id="@+id/menu_logout"
+        android:title="Logout"
+        android:icon="@drawable/ic_logout" />
+
+</menu>
